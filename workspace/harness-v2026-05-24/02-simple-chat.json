@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "meta": {
+    "id": "harness-v2026-05-24/02-simple-chat",
+    "title": "纯对话 - reasoning content 验证"
+  },
+  "model": {
+    "provider": "doubao",
+    "name": "doubao-seed-1-6-250615",
+    "params": {
+      "response_format": "text",
+      "temperature": 0.7,
+      "max_tokens": 1024,
+      "top_p": 1.0,
+      "stream": true
+    }
+  },
+  "tools": [],
+  "messages": [
+    { "role": "system", "content": "你是一个数学辅导老师,讲解时先思考再回答。" },
+    { "role": "user", "content": "请证明根号 2 是无理数。" }
+  ]
+}
